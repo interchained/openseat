@@ -79,6 +79,13 @@ python3 -m venv venv && source venv/bin/activate
 pip install pytest && python -m pytest tests/ -q
 ```
 
+## 📚 Documentation
+
+The full docs live in [`docs/guide/`](docs/guide/README.md) — start
+with the locked [V0 spec](SPEC.md), then architecture, consent & the
+audit log, SSE streaming, plugs, transports, personas, and the
+operator's handbook.
+
 ## 📖 The story
 
 Why a seat? Why a consultant? There's a little mythology growing around
