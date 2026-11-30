@@ -1,0 +1,25 @@
+Business Source License 1.1
+
+Licensor: Interchained LLC
+Licensed Work: OpenSeat Bot (the meeting-participant bot engine in this
+  `bot/` directory: transports that join Google Meet, Zoom, Microsoft
+  Teams and WhatsApp calls, the media pipeline, and session runtime)
+Change Date: 2030-11-30
+Change License: GNU General Public License v3.0 or later
+
+Additional Use Grant: You may use the Licensed Work for your own internal
+meetings and for development and testing, including running a bot in calls
+you host or are invited to. You may not offer the Licensed Work to third
+parties as a hosted or managed meeting-bot service, or embed it in a
+product sold to third parties, without a commercial license from the
+Licensor.
+
+Terms: The Licensed Work is provided under the Business Source License
+1.1 (https://mariadb.com/bsl11/). On the Change Date, or the fourth
+anniversary of the first public distribution of a version, whichever
+comes first, that version converts to the Change License above.
+
+Note on scope: This BUSL license covers ONLY the `bot/` directory.
+The rest of OpenSeat is GPLv3 (see ../LICENSE-GPLv3 and ../LICENSING.md),
+and vendored AgentCall material under ../third_party/agentcall/ remains
+MIT under its original license.
